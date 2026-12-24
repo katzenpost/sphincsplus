@@ -1,6 +1,7 @@
 package sphincsplus
 
 //#cgo linux LDFLAGS: "-L./ -L/usr/lib/x86_64-linux-gnu/ -lcrypto"
+//#cgo windows LDFLAGS: -lbcrypt
 //#include "api.h"
 import "C"
 import (
